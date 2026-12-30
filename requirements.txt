@@ -1,0 +1,3 @@
+# Project dependencies
+# Currently using only Python standard library modules (sys, platform, os).
+# To add packages later: pip install <package-name> && pip freeze > requirements.txt
